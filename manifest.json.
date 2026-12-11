@@ -1,1 +1,5 @@
-<link rel="manifest" href="manifest.json">
+{
+  "name": "OPTIMISTIC GLOBAL SERVICE",
+  "short_name": "OGS",
+  "description": "Your World, Our Service."
+}
