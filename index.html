@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optimistic Global Service</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#071526;color:white}
+header{padding:25px 18px;background:#102d49;text-align:center}
+h1{color:#f5bd48;margin:10px 0}
+.hero{padding:35px 20px;text-align:center;background:linear-gradient(135deg,#102d49,#075b63)}
+.hero h2{font-size:28px}
+section{padding:20px}
+.card{background:#142b40;padding:20px;margin:14px 0;border-radius:14px}
+.card h3{color:#f5bd48}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:0;border-radius:7px}
+button{background:#f5bd48;color:#071526;border:0;padding:14px;border-radius:8px;font-weight:bold;width:100%;margin-top:10px}
+footer{text-align:center;padding:25px;background:#102d49}
+</style>
+</head>
+<body>
+<header>
+<h1>OPTIMISTIC GLOBAL SERVICE 🌍</h1>
+<p>Your World, Our Service.</p>
+</header>
+<div class="hero">
+<h2>Connecting You to Endless Possibilities</h2>
+<p>Your trusted partner for global services.</p>
+</div>
+<section>
+<h2>Our Services</h2>
+<div class="card"><h3>✈️ Flight Booking</h3><p>Get assistance with flight enquiries and reservations.</p></div>
+<div class="card"><h3>🏠 Apartment Booking</h3><p>Find accommodation options in the UK and beyond.</p></div>
+<div class="card"><h3>🛍️ Shopping Services</h3><p>Shopping assistance and delivery enquiries.</p></div>
+<div class="card"><h3>🌍 Global Business Services</h3><p>Business support and international connections.</p></div>
+<div class="card">
+<h3>Send a Booking Enquiry</h3>
+<form onsubmit="sendMessage(event)">
+<input id="name" placeholder="Your full name" required>
+<input id="contact" placeholder="Your phone or email" required>
+<select id="service">
+<option>Flight Booking</option>
+<option>Apartment Booking</option>
+<option>Shopping Services</option>
+<option>Business Services</option>
+</select>
+<textarea id="details" placeholder="Tell us what you need"></textarea>
+<button type="submit">Send Enquiry on WhatsApp</button>
+</form>
+</div>
+</section>
+<footer>
+<p>OPTIMISTIC GLOBAL SERVICE 🌍</p>
+<p>Your World, Our Service.</p>
+</footer>
+<script>
+function sendMessage(e){
+e.preventDefault();
+const message="Hello Optimistic Global Service!%0AName: "+encodeURIComponent(document.getElementById('name').value)+"%0AContact: "+encodeURIComponent(document.getElementById('contact').value)+"%0AService: "+encodeURIComponent(document.getElementById('service').value)+"%0ADetails: "+encodeURIComponent(document.getElementById('details').value);
+window.open("https://wa.me/2348062402427?text="+message,"_blank");
+}
+</script>
+</body>
+</html>
