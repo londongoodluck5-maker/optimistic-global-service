@@ -1,7 +1,6 @@
-
 {
   "name": "OPTIMISTIC GLOBAL SERVICE",
-  
+  "short_name": "OGS",
   "description": "Your World, Our Service. Connecting You to Endless Possibilities.",
   "start_url": "./",
   "display": "standalone",
